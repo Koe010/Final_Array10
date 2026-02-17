@@ -1,0 +1,14 @@
+D:\10_แสงหาญ\ConsoleApp2\ConsoleApp2\obj\Debug\net8.0\ConsoleApp2.GeneratedMSBuildEditorConfig.editorconfig
+D:\10_แสงหาญ\ConsoleApp2\ConsoleApp2\obj\Debug\net8.0\ConsoleApp2.AssemblyInfoInputs.cache
+D:\10_แสงหาญ\ConsoleApp2\ConsoleApp2\obj\Debug\net8.0\ConsoleApp2.AssemblyInfo.cs
+D:\10_แสงหาญ\ConsoleApp2\ConsoleApp2\obj\Debug\net8.0\ConsoleApp2.csproj.CoreCompileInputs.cache
+D:\10_แสงหาญ\ConsoleApp2\ConsoleApp2\bin\Debug\net8.0\ConsoleApp2.exe
+D:\10_แสงหาญ\ConsoleApp2\ConsoleApp2\bin\Debug\net8.0\ConsoleApp2.deps.json
+D:\10_แสงหาญ\ConsoleApp2\ConsoleApp2\bin\Debug\net8.0\ConsoleApp2.runtimeconfig.json
+D:\10_แสงหาญ\ConsoleApp2\ConsoleApp2\bin\Debug\net8.0\ConsoleApp2.dll
+D:\10_แสงหาญ\ConsoleApp2\ConsoleApp2\bin\Debug\net8.0\ConsoleApp2.pdb
+D:\10_แสงหาญ\ConsoleApp2\ConsoleApp2\obj\Debug\net8.0\ConsoleApp2.dll
+D:\10_แสงหาญ\ConsoleApp2\ConsoleApp2\obj\Debug\net8.0\refint\ConsoleApp2.dll
+D:\10_แสงหาญ\ConsoleApp2\ConsoleApp2\obj\Debug\net8.0\ConsoleApp2.pdb
+D:\10_แสงหาญ\ConsoleApp2\ConsoleApp2\obj\Debug\net8.0\ConsoleApp2.genruntimeconfig.cache
+D:\10_แสงหาญ\ConsoleApp2\ConsoleApp2\obj\Debug\net8.0\ref\ConsoleApp2.dll
